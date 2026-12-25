@@ -247,8 +247,8 @@ html{scroll-behavior:smooth}
 @media(hover:hover){.mn:hover path:nth-child(even){transform:scaleX(.6)}.sg:hover,.up:hover{opacity:.6}}
 .hd :focus-visible,.tk:focus-visible{outline:1px solid #fff;outline-offset:4px}
 .top .w,.top .s{visibility:hidden}
-/* В проектах по центру строки встают названия брендов, имя на это время уступает им место */
-.pj .up{opacity:0;visibility:hidden}
+/* Имя видно только в самом верху страницы, при прокрутке плавно исчезает */
+.sc .up{opacity:0;visibility:hidden}
 body::before{content:"";position:fixed;inset:0 0 auto;height:57px;z-index:1;background:#000;opacity:0;pointer-events:none;transition:opacity .35s}
 .sc body::before{opacity:1}
 #steps{scroll-margin-top:66px}#dirs,#work,#about{scroll-margin-top:24px}
